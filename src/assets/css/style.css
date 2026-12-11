@@ -478,6 +478,11 @@ strong, b { font-weight: 500; }
   object-fit: cover;
   opacity: 0.75;
 }
+/* Avion Air France KLM : image agrandie et descendue pour que l'avion passe sous le bouton */
+.tuile__photo--avion { inset: auto 0 auto 0; top: -2%; height: 160%; }
+@media (max-width: 639px) {
+  .tuile--avion { min-height: 460px; padding-bottom: 140px; }
+}
 .tuile__titre,
 .tuile__periode,
 .tuile .bouton { position: relative; }
