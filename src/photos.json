@@ -1,0 +1,319 @@
+{
+  "equipe-post-it-vitre": {
+    "largeurs": [
+      600,
+      800,
+      1200,
+      1600,
+      2000,
+      2400
+    ],
+    "largeur": 2400,
+    "hauteur": 1600
+  },
+  "post-it-bureau": {
+    "largeurs": [
+      400,
+      600,
+      700,
+      900,
+      1600
+    ],
+    "largeur": 1600,
+    "hauteur": 1067
+  },
+  "puzzle-lumineux": {
+    "largeurs": [
+      400,
+      600,
+      700,
+      900
+    ],
+    "largeur": 900,
+    "hauteur": 782
+  },
+  "animateur-tableau-blanc": {
+    "largeurs": [
+      400,
+      600,
+      700,
+      900,
+      1400
+    ],
+    "largeur": 1400,
+    "hauteur": 1050
+  },
+  "avion-jardins": {
+    "largeurs": [
+      400,
+      557
+    ],
+    "largeur": 557,
+    "hauteur": 544
+  },
+  "helicoptere-airbus": {
+    "largeurs": [
+      600,
+      800,
+      1000,
+      1400
+    ],
+    "largeur": 1400,
+    "hauteur": 991
+  },
+  "hublot-avion": {
+    "largeurs": [
+      390
+    ],
+    "largeur": 390,
+    "hauteur": 521
+  },
+  "statue-justice": {
+    "largeurs": [
+      400,
+      600,
+      640
+    ],
+    "largeur": 640,
+    "hauteur": 427
+  },
+  "atelier-post-it-mur": {
+    "largeurs": [
+      600,
+      800,
+      1000,
+      1400
+    ],
+    "largeur": 1400,
+    "hauteur": 764
+  },
+  "embleme-rolls-royce": {
+    "largeurs": [
+      600,
+      800,
+      1000,
+      1462
+    ],
+    "largeur": 1462,
+    "hauteur": 822
+  },
+  "capitole-toulouse": {
+    "largeurs": [
+      600,
+      800,
+      1000,
+      1600
+    ],
+    "largeur": 1600,
+    "hauteur": 1067
+  },
+  "enfant-tablette": {
+    "largeurs": [
+      600,
+      800,
+      1000,
+      1200
+    ],
+    "largeur": 1200,
+    "hauteur": 774
+  },
+  "aeroport-toulouse-blagnac": {
+    "largeurs": [
+      600,
+      800,
+      1000
+    ],
+    "largeur": 1000,
+    "hauteur": 520
+  },
+  "dgac-batiment": {
+    "largeurs": [
+      600,
+      800,
+      1000,
+      1600
+    ],
+    "largeur": 1600,
+    "hauteur": 875
+  },
+  "reunion-homme-femme": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1500
+  },
+  "antenne-telecom": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 3000
+  },
+  "avion-ciel-nuageux": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1333
+  },
+  "champ-de-ble": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1123
+  },
+  "post-it-tableau-main": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1334
+  },
+  "airbus-a380": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1332
+  },
+  "tubes-laboratoire": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1333
+  },
+  "equipe-celebre-succes": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1125
+  },
+  "participants-formation": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1333
+  },
+  "groupe-jeunes-professionnels": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1333
+  },
+  "deux-hommes-reunion": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1333
+  },
+  "reunion-conseil": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1125
+  },
+  "bureau-ordinateur-crayons": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1331
+  },
+  "tableau-post-it-deux-femmes": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1325
+  },
+  "formateur-equipe": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1333
+  },
+  "deux-hommes-conversation": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1125
+  },
+  "reunion-bureau-ensoleille": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1334
+  },
+  "ville-vue-aerienne": {
+    "largeurs": [
+      600,
+      1000,
+      1600,
+      2000
+    ],
+    "largeur": 2000,
+    "hauteur": 1333
+  }
+}

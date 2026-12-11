@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.obriotconsulting.fr/#entreprise",
+      "name": "Obriot Consulting",
+      "description": "Coaching agile, formations Scrum et SAFe, animation d'ateliers et accompagnement de transformations agiles à Toulouse.",
+      "url": "https://www.obriotconsulting.fr/",
+      "logo": "https://www.obriotconsulting.fr/apple-touch-icon.png",
+      "image": "https://www.obriotconsulting.fr/assets/img/partage.png",
+      "telephone": "+33672503230",
+      "email": "contact@obriotconsulting.fr",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Toulouse",
+        "addressRegion": "Occitanie",
+        "addressCountry": "FR"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Toulouse" },
+        { "@type": "AdministrativeArea", "name": "Haute-Garonne" },
+        { "@type": "AdministrativeArea", "name": "Occitanie" }
+      ],
+      "founder": { "@id": "https://www.obriotconsulting.fr/#marion-obriot" },
+      "sameAs": ["https://www.linkedin.com/in/marionobriot/"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Coaching agile", "url": "https://www.obriotconsulting.fr/coaching-agile" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Formations Scrum et SAFe", "url": "https://www.obriotconsulting.fr/formations" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Animation d'ateliers et facilitation", "url": "https://www.obriotconsulting.fr/gestion-de-projet" } }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.obriotconsulting.fr/#marion-obriot",
+      "name": "Marion Obriot",
+      "jobTitle": "Coach agile, SAFe Practice Consultant (SPC)",
+      "worksFor": { "@id": "https://www.obriotconsulting.fr/#entreprise" },
+      "telephone": "+33672503230",
+      "email": "contact@obriotconsulting.fr",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Toulouse",
+        "addressCountry": "FR"
+      },
+      "knowsAbout": ["Coaching agile", "SAFe", "Scrum", "Kanban", "Transformation agile", "Formation agile"],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "SAFe Practice Consultant (SPC)",
+        "credentialCategory": "certification"
+      },
+      "sameAs": ["https://www.linkedin.com/in/marionobriot/"]
+    }
+  ]
+}

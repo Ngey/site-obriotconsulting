@@ -1,0 +1,17 @@
+# Le dépôt GitHub est public : on n'y met que ce qui sert à construire le site.
+
+# Généré
+dist/
+node_modules/
+package-lock.json
+
+# Documents de travail (restent sur le Mac uniquement)
+capture/
+revue/
+A-VALIDER-CLIENTE.md
+CLAUDE.md
+.claude/
+
+# Système
+.DS_Store
+MISE-EN-LIGNE.md

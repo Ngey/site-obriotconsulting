@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 339" role="img" aria-labelledby="logo-titre">
+  <title id="logo-titre">Obriot Consulting</title>
+  <defs>
+    <pattern id="logo-rayures" width="9.284" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect x="-0.81" width="2.3" height="10" fill="#1F2837"/>
+      <rect x="8.47" width="2.3" height="10" fill="#1F2837"/>
+    </pattern>
+  </defs>
+  <rect width="310" height="339" fill="#394253"/>
+  <rect width="310" height="339" fill="url(#logo-rayures)"/>
+  <path d="M155 48.75 280.75 174.5 155 300.25 29.25 174.5Z" fill="#8ED3C1"/>
+  <path d="M155 67.75 261.75 174.5 155 281.25 48.25 174.5Z" fill="none" stroke="#313C4E" stroke-width="7.07"/>
+  <g fill="none" stroke="#313C4E" stroke-width="4">
+    <circle cx="136" cy="179" r="18"/>
+    <path d="M193.57 165.21A18 18 0 1 0 193.57 192.79"/>
+  </g>
+</svg>
