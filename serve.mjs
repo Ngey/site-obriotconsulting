@@ -46,7 +46,8 @@ async function resolve(urlPath) {
 }
 
 createServer(async (req, res) => {
-  const { pathname } = new URL(req.url, 'http://localhost');
+  // « //chemin » ferait planter new URL : on ramène les barres multiples à une seule
+  const { pathname } = new URL(req.url.replace(/^\/+/, '/'), 'http://localhost');
   let file = await resolve(pathname);
   let status = 200;
   if (!file) {

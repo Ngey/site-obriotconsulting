@@ -771,7 +771,7 @@ strong, b { font-weight: 500; }
 @media (min-width: 960px) {
   .pied { min-height: 191px; padding: 28px 0 16px; }
   .pied__colonnes {
-    grid-template-columns: 270px 340px 370px;
+    grid-template-columns: repeat(3, 1fr);
     gap: 0;
     width: var(--grille);
     margin: 0 auto;
@@ -798,6 +798,47 @@ strong, b { font-weight: 500; }
 @media (min-width: 960px) {
   .page-texte { padding: 80px 20px 96px; }
   .page-texte .titre-script { font-size: 56px; }
+}
+
+/* ---------- Effet de profondeur au défilement (comme sur Wix) ----------
+   Mesuré sur Wix : la photo a la hauteur de l'écran et défile à 20 % de la
+   vitesse de la page (elle paraît presque fixe pendant que le cadre glisse).
+   Sans script : navigateurs récents uniquement ; ailleurs, la photo reste
+   simplement immobile dans son cadre. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    /* « clip » rogne comme « hidden » sans bloquer le suivi du défilement */
+    .hero,
+    .tuile { overflow: clip; }
+    .hero__photo,
+    .tuile__photo {
+      top: 0;
+      bottom: auto;
+      height: 100lvh;
+      min-height: 100%;
+      animation: profondeur linear both;
+      animation-timeline: view();
+      /* de l'entrée du cadre par le bas de l'écran jusqu'à 2000 px plus loin */
+      animation-range: cover 0% cover 2000px;
+    }
+    /* Avion Air France KLM : effet plus doux, pour que l'avion reste sous le bouton */
+    .tuile .tuile__photo--avion {
+      top: -12%;
+      height: 172%;
+      min-height: 0;
+      animation-name: profondeur-douce;
+      animation-range: cover 0% cover 100%;
+    }
+  }
+}
+/* Décalage = 80 % du chemin parcouru : la photo avance à 20 % de la vitesse */
+@keyframes profondeur {
+  from { translate: 0 -80vh; }
+  to { translate: 0 calc(1600px - 80vh); }
+}
+@keyframes profondeur-douce {
+  from { translate: 0 -5.8%; }
+  to { translate: 0 5.8%; }
 }
 
 /* ---------- Mouvement réduit ---------- */
